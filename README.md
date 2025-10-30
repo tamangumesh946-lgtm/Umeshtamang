@@ -1,2 +1,3 @@
-# Umeshtamang
-Himalayan Herbs Nepal exports premium Himalayan herbal products worldwide — pure, sustainable, and crafted by nature
+# Himalayan Herbs Nepal
+
+Welcome to the official website of Himalayan Herbs Nepal. Here you will find the finest herbs sourced directly from the Himalayas.
